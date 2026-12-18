@@ -1,5 +1,7 @@
 # AIGapChecker MCP Server
 
+[![AIGapChecker MCP connector](https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp)
+
 Official documentation and client setup guide for the **AIGapChecker Remote MCP Server** (`https://aigapchecker.com/mcp`).
 
 > **What is AIGapChecker?**
@@ -213,6 +215,12 @@ Paste this prompt into Claude Code, Cursor, or Codex after connecting:
 - Website: [https://aigapchecker.com](https://aigapchecker.com)
 - Support & factual corrections: `support@aigapchecker.com`
 - Repository scope: Documentation-only repository for the hosted remote MCP server.
+
+## Glama MCP Listing
+
+Browse AIGapChecker's tool definitions, quality score, and endpoint health on Glama, or test the remote server in your browser with [MCP Inspector](https://glama.ai/mcp/inspector):
+
+- **Glama Connector**: [https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp](https://glama.ai/mcp/connectors/io.github.aigapchecker-ai/aigapchecker-mcp)
 
 ## License
 
